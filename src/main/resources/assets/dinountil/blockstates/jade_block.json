@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dinountil:block/jade_block"
+    }
+  }
+}

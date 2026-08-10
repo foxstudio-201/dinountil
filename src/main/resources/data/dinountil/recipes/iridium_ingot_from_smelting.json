@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    {
+      "item": "dinountil:raw_iridium"
+    }
+  ],
+  "result": "dinountil:iridium_ingot",
+  "experience": 2.5,
+  "cookingtime": 200
+}

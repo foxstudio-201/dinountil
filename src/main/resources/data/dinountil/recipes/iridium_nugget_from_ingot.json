@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dinountil:iridium_ingot"
+    }
+  ],
+  "result": {
+    "item": "dinountil:iridium_nugget",
+    "count": 9
+  }
+}

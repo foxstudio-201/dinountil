@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dinountil:jade_block"
+    }
+  ],
+  "result": {
+    "item": "dinountil:jade_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dinountil:raw_mythril_block"
+    }
+  ],
+  "result": {
+    "item": "dinountil:raw_mythril",
+    "count": 9
+  }
+}

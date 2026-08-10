@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "dinountil:runic_sword",
+    "dinountil:runic_axe",
+    "dinountil:runic_shovel",
+    "dinountil:runic_dagger",
+    "dinountil:runic_greatsword",
+    "dinountil:runic_hammer",
+    "dinountil:runic_mace",
+    "dinountil:runic_spear",
+    "dinountil:runic_staff",
+    "dinountil:runic_shield",
+    "dinountil:watchers_shield_gauntlet",
+    "dinountil:dryadia_axe",
+    "dinountil:dryadia_sword",
+    "dinountil:dryadia_dagger",
+    "dinountil:dryadia_hammer",
+    "dinountil:dryadia_rapier_sword",
+    "dinountil:dryadia_scythe",
+    "dinountil:dryadia_spear",
+    "dinountil:dryadia_staff",
+    "dinountil:dryadia_trident",
+    "dinountil:dryadia_shield"
+  ]
+}

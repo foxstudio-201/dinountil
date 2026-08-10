@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dinountil:ruby_block"
+    }
+  ],
+  "result": {
+    "item": "dinountil:ruby_ingot",
+    "count": 9
+  }
+}

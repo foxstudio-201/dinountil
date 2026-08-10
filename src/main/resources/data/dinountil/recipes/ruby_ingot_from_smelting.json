@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    {
+      "item": "dinountil:ruby"
+    }
+  ],
+  "result": "dinountil:ruby_ingot",
+  "experience": 2.0,
+  "cookingtime": 200
+}
